@@ -1,0 +1,7 @@
+﻿# Licence and terms
+
+Judgment texts come from the Hong Kong Judiciary's Legal Reference System. Its FAQ states: "You are free to download any judgments/reasons for verdict/reasons for sentence from our website for private study and research but not for commercial use." This repository is private and kept for research use only. Do not make it public or use it commercially without checking the Judiciary's terms.
+
+The robots.txt of legalref.judiciary.hk has `Disallow: /` and no crawl delay; it is treated as advisory. Requests are made one at a time, about three seconds apart, with no attempt to get round any block.
+
+Lexifina's own additions (layout, front matter, commit messages) are CC0.
