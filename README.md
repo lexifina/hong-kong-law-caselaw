@@ -1,6 +1,6 @@
 ﻿# Hong Kong case law
 
-Part of lexifina/global-law. Private repository.
+Part of lexifina/global-law.
 
 Judgments of the Hong Kong courts as the Judiciary's Legal Reference System (legalref.judiciary.hk) publishes them: one commit per judgment, dated noon Hong Kong time on the day of judgment (pre-1970 judgments carry 1970-01-01), laid out as `court/year/month/`. The text is the published HTML text, unchanged, in the language the Judiciary published it in.
 
